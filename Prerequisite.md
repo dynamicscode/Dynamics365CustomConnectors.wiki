@@ -1,0 +1,2 @@
+For authentication you'll need to register an App in Azure. Follow this [link](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/developer/authenticate-users) to register a new app.
+Currently, only Authorisation Code Flow is available in OAuth 2.0 in customer connector.
